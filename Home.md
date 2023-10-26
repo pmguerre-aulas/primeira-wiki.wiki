@@ -76,7 +76,6 @@ O link para a [Universidade do Algarve][ualg], ou para o [Github][1], ou para [g
 [google]: https://google.com
 [1]: https://github.com
 
-
 ## Imagens
 
 
