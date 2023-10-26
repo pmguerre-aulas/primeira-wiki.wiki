@@ -22,3 +22,15 @@ escrevendo o nome do emoji entre :
 - [ ] preparar as perguntas para a frequência
 - [x] lançar o sumário da aula passada
 
+## Alertas do Github
+
+> [!NOTE]
+> Uma nota de texto
+
+> [!IMPORTANT]
+> Uma nota importante
+
+> [!WARNING]
+> Uma nota de aviso
+
+[Ligação à página da Sintaxe básica]()
