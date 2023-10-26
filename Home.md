@@ -84,3 +84,5 @@ Imagens é como se fossem links, para com um ! no inicio
 
 ![Estudar onde é bom viver](https://www.ualg.pt/sites/default/files/inline-images/estudar_3.png)
 
+![GitHub-Logo](https://github.com/pmguerre-aulas/primeira-wiki/assets/146948000/00423c55-3d66-42c7-a004-b5d6b485e4c7)
+
